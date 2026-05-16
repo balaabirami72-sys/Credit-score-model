@@ -1,7 +1,7 @@
 
 ## 🔗 Live Demo
 Click here to open the web app: 
-**[Launch]((https://credit-score-model-abc.streamlit.app/))**
+(https://credit-score-model-abc.streamlit.app/)
 
 ---
 ## 🛠️ Built With
